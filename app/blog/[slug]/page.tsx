@@ -12,7 +12,14 @@ import { images, site } from "@/data/site";
 import { JsonLd } from "@/lib/seo";
 
 const sectionId = (heading: string) => heading.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/(^-|-$)/g, "");
-const isoDate = (date: string) => `${date}T09:00:00-04:00`;
+const isoDate = (date: string) => {
+  const zoneName = new Intl.DateTimeFormat("en-US", {
+    timeZone: "America/New_York",
+    timeZoneName: "longOffset",
+  }).formatToParts(new Date(`${date}T12:00:00Z`)).find((part) => part.type === "timeZoneName")?.value;
+  const offset = zoneName?.replace("GMT", "") ?? "-05:00";
+  return `${date}T09:00:00${offset}`;
+};
 const bodyText = (body: string | string[]) => Array.isArray(body) ? body : [body];
 
 export function generateStaticParams() { return blogs.map(({ slug }) => ({ slug })); }

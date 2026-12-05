@@ -37,6 +37,150 @@ const articleImages = {
 
 export const blogs: BlogPost[] = [
   {
+    slug: "furnace-keeps-turning-on-and-off",
+    title: "Why Does My Furnace Keep Turning On and Off?",
+    seoTitle: "Furnace Keeps Turning On and Off? VA, DC & MD Guide",
+    description: "Learn what furnace short cycling looks like, which checks are safe, what to record, and when repeated starts and stops need heating repair.",
+    date: "2026-12-05",
+    dateModified: "2026-12-05",
+    readTime: "10 min read",
+    category: "Furnace troubleshooting",
+    focusKeyword: "furnace keeps turning on and off",
+    keywords: ["furnace keeps turning on and off", "furnace short cycling", "furnace shuts off before reaching temperature", "furnace starts then stops", "heating repair Northern Virginia", "furnace repair Manassas VA"],
+    image: "/images/blog/furnace-short-cycling-guide.webp",
+    imageAlt: "Closed residential gas furnace with two PVC vent pipes and a wall thermostat in a finished basement utility area",
+    quickAnswer: "A furnace may be short cycling when it repeatedly starts, shuts down before the thermostat reaches its setpoint, and starts again soon afterward. Cycle length changes with the equipment, thermostat, weather, and building, so one short run does not identify a fault. Confirm Heat mode and the setpoint, check a normal user-access filter, open supply registers and return grilles, and record the timing. If the pattern continues, turn the system off and request diagnosis. Leave immediately for a carbon monoxide alarm or natural-gas odor, and call emergency services or the gas utility from outside.",
+    intro: "A furnace that starts and stops over and over can leave the house cold even though the thermostat keeps calling for heat. HVAC technicians call this short cycling. The blower sound alone cannot identify why it happens. Airflow trouble, thermostat input, the ignition sequence, safety controls, venting, and equipment sizing can produce similar symptoms. This guide helps homeowners and property teams in Northern Virginia, Washington, DC, and nearby Maryland describe the pattern safely and decide what kind of service to request.",
+    sections: [
+      {
+        heading: "What furnace short cycling looks like",
+        body: [
+          "Short cycling describes repeated heating calls that end before the home reaches the thermostat setpoint, followed by another start soon afterward. A furnace may light briefly, shut the burners off, keep the blower running for a while, and try again later. In other cases, the whole system stops between attempts. Those details matter because the burner and blower do not always start or stop at the same moment.",
+          "There is no single cycle time that fits every furnace. Outdoor temperature, thermostat settings, equipment staging, home heat loss, and system design all affect runtime. Carrier describes repeated runs under roughly five to ten minutes as a sign worth attention, while Trane notes that normal patterns still vary with weather and furnace type. Watch for repetition, loss of temperature, and shutdown before the setpoint instead of judging one cycle by a stopwatch.",
+          "A furnace that reaches the setpoint and stays off for a reasonable period may be completing normal calls for heat. A system that repeatedly starts and stops while the room temperature stays below the setpoint needs a closer look. Do not keep changing the thermostat to force another start. Record the pattern first."
+        ]
+      },
+      {
+        heading: "Watch the thermostat, burner, and blower pattern",
+        body: [
+          "Start in the occupied space. Write down the room temperature, requested temperature, thermostat mode, fan setting, and any message or code. Note whether the thermostat still shows a call for heat when the warm air stops. A thermostat near direct sun, a draft, a supply register, or another heat source can read a different condition from the rest of the home, but placement alone does not prove it caused the cycling.",
+          "Listen for the sequence without opening the furnace. Record when the system begins, when warm air reaches a register, when the air cools, whether the blower continues, and when the next attempt starts. A short phone video of the thermostat and the sound from a normal occupied area may help the service team. Do not enter a locked mechanical room, remove a panel, or reach through a grille to capture it.",
+          "Check more than one room. If the thermostat area warms quickly while distant rooms stay cold, the notes may point the technician toward airflow, distribution, sizing, or building-load questions. If several apartments report the same pattern, property management should treat it as a possible shared-system or building-level issue."
+        ]
+      },
+      {
+        heading: "Make these safe checks before requesting repair",
+        body: [
+          "Confirm that the thermostat is set to Heat and that the setpoint is above the measured room temperature. Review the ordinary schedule, hold, and battery indicators that the user manual explains. Set the fan to Auto unless the equipment instructions call for another setting. Avoid installer menus, wiring changes, factory resets, and thermostat jumpers.",
+          "Check the filter only when it is in a routine user-access location. Use the size, direction, and filter type specified for the system. A dirty or unsuitable filter can restrict airflow. ENERGY STAR advises regular filter inspection and includes starting, operating, shutdown, controls, blower components, and heating-specific combustion items in a professional maintenance check.",
+          "Open supply registers and return grilles and move furniture, rugs, curtains, or stored items that block them. Leave equipment panels, gas piping, vent connectors, switches, and safety controls alone. If an accessible filter replacement and open grilles do not end the repeated cycling, stop running the furnace and arrange professional diagnosis."
+        ],
+        bullets: [
+          "Record the room temperature, setpoint, mode, fan setting, and thermostat message",
+          "Check a normal user-access filter and follow the equipment instructions",
+          "Open and uncover supply registers and return grilles",
+          "Note the start, warm-air, shutdown, blower, and restart timing",
+          "Stop repeated resets and leave furnace panels closed"
+        ]
+      },
+      {
+        heading: "Several problems can cause the same cycling pattern",
+        body: "Short cycling describes an operating pattern. Timing may narrow the investigation. Confirming the cause requires a technician to check the full operating sequence and take equipment-specific measurements.",
+        subsections: [
+          {
+            heading: "Restricted airflow and overheating",
+            body: "A clogged filter, blocked return, closed registers, blower problem, or another airflow restriction can allow heat to build inside the furnace. A safety limit may stop burner operation when the equipment gets too hot. The blower may continue while the furnace cools, then the system may try again. Replacing the correct accessible filter and opening grilles are reasonable checks. Duct changes, blower work, and safety-control testing belong to a qualified technician."
+          },
+          {
+            heading: "Thermostat and control input",
+            body: "Incorrect settings, low batteries on some models, poor thermostat location, damaged wiring, or a control fault can interrupt the call for heat. Compare the thermostat reading with a separate room thermometer if one is already available, and record any blank screen or message. Do not remove the thermostat or touch low-voltage wiring as a trial fix."
+          },
+          {
+            heading: "Ignition, flame proving, and safety controls",
+            body: "A gas furnace must complete a controlled ignition sequence and confirm safe burner operation. An ignition problem, flame-proving fault, limit event, pressure-switch condition, venting problem, or another control issue may stop the burners. These causes can look alike to a homeowner. Do not clean a flame sensor, relight an unfamiliar pilot, bypass a switch, or keep restarting the system."
+          },
+          {
+            heading: "Equipment sizing and building load",
+            body: "Oversized equipment may satisfy the thermostat area quickly and cycle more often, especially if the pattern has existed since installation or followed major building changes. ENERGY STAR recommends sizing from the home's actual characteristics because oversized equipment may cycle too frequently. A short cycle does not prove the furnace is oversized. Sizing requires a property-specific load calculation and review of the installed system."
+          }
+        ]
+      },
+      {
+        heading: "Know when to shut the furnace off or leave the property",
+        body: [
+          "Turn the furnace off from the normal thermostat control and request prompt service when repeated cycling continues after basic user checks, the home keeps losing temperature, the furnace stops before reaching the setpoint, or a new bang, scraping sound, burning odor, fault message, or breaker trip appears. Do not repeatedly reset a breaker or restart equipment that shuts itself down.",
+          "A carbon monoxide alarm changes the response. CPSC says to move outside immediately, call 911 or the fire department, account for everyone, and stay out until responders give permission to return. Do not search for the source. If you smell natural gas or hear hissing near gas equipment, leave without operating switches or devices and call 911 and the gas utility from a safe location.",
+          "Smoke, visible flame outside the burner compartment, scorching, or an active electrical event also calls for emergency response. Carbon monoxide has no smell, so the absence of an odor does not make a repeated shutdown safe. Keep CO alarms active, and have repeated furnace shutdowns diagnosed by qualified service personnel."
+        ]
+      },
+      {
+        heading: "Give the service team a useful symptom record",
+        body: [
+          "Useful notes include the furnace fuel and model if known, the thermostat display, room temperature and setpoint, approximate run and off times, whether the blower continues after the burners stop, rooms affected, filter condition, and the first time the pattern appeared. Mention a recent thermostat change, filter change, renovation, outage, service visit, or equipment installation without assuming it caused the problem.",
+          "For apartments and managed properties, include the building and unit, equipment location, resident contact, access instructions, approval contact, and whether other units report the same symptom. Report any alarm, gas-utility visit, emergency response, or prior shutdown before the technician arrives. Residents should never delay evacuation for management notification when an alarm or gas odor is present.",
+          "Clear observations help the technician reproduce the complaint and choose the right tests. The technician still needs measurements at the equipment to evaluate combustion, venting, electrical operation, controls, temperature rise, airflow, and safety limits."
+        ]
+      },
+      {
+        heading: "Choose repair, maintenance, or replacement based on the finding",
+        body: [
+          "Repeated shutdowns are an active repair concern. A maintenance appointment is meant for planned inspection and care when the system is operating normally. Tell the scheduler that the furnace keeps turning on and off so the visit is prepared as diagnosis, not a routine tune-up.",
+          "A repair finding may involve airflow, the thermostat, ignition, a sensor, a control, a motor, venting, or another system-specific condition. Replacement should come from the furnace's actual condition, repair history, safety findings, installation, and fit for the building. Short cycling by itself does not establish that the furnace needs replacement.",
+          "If sizing becomes part of the discussion, ask how the recommendation uses the home's heating load and the installed duct system. Furnace capacity should match the property's calculated heating load and duct system."
+        ]
+      },
+      {
+        heading: "Get furnace help in Northern Virginia, DC, and Maryland",
+        body: [
+          "Hot & Cool Services provides heating repair for furnaces and heat pumps in Manassas and across Northern Virginia, Washington, DC, and nearby Maryland communities. Share the cycling record, thermostat information, equipment type, property address, and access details when requesting service.",
+          "For a carbon monoxide alarm, gas odor, smoke, fire, or possible exposure symptoms, leave and call emergency services first. For repeated cycling without an emergency warning, turn the furnace off and schedule heating repair so the operating sequence can be checked on site."
+        ]
+      }
+    ],
+    relatedServices: ["heating-repair", "hvac-maintenance", "apartment-hvac"],
+    faqTitle: "Furnace short-cycling questions",
+    faqIntro: "These answers help describe repeated furnace starts and stops without guessing at the failed component.",
+    faqs: [
+      {
+        question: "How can I tell if my furnace is short cycling?",
+        answer: "Watch for repeated starts that end before the thermostat reaches its setpoint, followed by another attempt soon afterward. Record the burner, blower, thermostat, and temperature pattern. Cycle length varies by furnace, weather, controls, and home, so one short run does not prove there is a fault."
+      },
+      {
+        question: "Can a dirty furnace filter cause short cycling?",
+        answer: "A dirty or unsuitable filter can restrict airflow. Heat may build in the furnace and trigger a safety limit that stops burner operation. Check only a routine user-access filter and install the specified size and type. If cycling continues, turn the system off and request diagnosis."
+      },
+      {
+        question: "Why does the blower keep running after the furnace shuts off?",
+        answer: "The blower may run after the burners stop to move remaining heat or because a safety control responded to high temperature. The pattern cannot identify the cause by itself. Record how long the blower runs and whether the burners restart, then have persistent cycling evaluated."
+      },
+      {
+        question: "Should I keep resetting a furnace that turns off?",
+        answer: "No. Repeated resets can erase useful fault information and keep operating equipment that is shutting down for a reason. Confirm ordinary thermostat settings, the accessible filter, and open grilles once. Then turn the furnace off and request service if the pattern continues."
+      },
+      {
+        question: "When is furnace short cycling an emergency?",
+        answer: "Leave immediately for a carbon monoxide alarm or natural-gas odor and call 911, the fire department, or the gas utility from outside as appropriate. Smoke, visible flame outside the burner compartment, scorching, or an active electrical event also needs emergency response. Persistent cycling without those warnings still needs prompt HVAC diagnosis."
+      }
+    ],
+    internalLinks: [
+      { title: "Heating repair", description: "Request property-specific diagnosis when a furnace repeatedly starts and stops or cannot maintain temperature.", href: "/services/heating-repair" },
+      { title: "Furnace and carbon monoxide safety", description: "Follow the separate emergency and seasonal guidance for gas odor, carbon monoxide alarms, first-start concerns, and fuel-burning equipment.", href: "/blog/furnace-carbon-monoxide-safety-checklist" },
+      { title: "HVAC maintenance", description: "Plan seasonal care when the system is operating normally and no active repair symptom is present.", href: "/services/hvac-maintenance" },
+      { title: "How often to schedule HVAC maintenance", description: "Compare planned maintenance with the different response needed for repeated shutdowns or another active fault.", href: "/blog/how-often-should-hvac-maintenance-be-scheduled" },
+      { title: "Heat pump blowing cold air", description: "Use the heat-pump guide when the property has an outdoor heat pump and the symptom involves cool air, frost, or defrost behavior.", href: "/blog/heat-pump-blowing-cold-air-heat-mode" },
+      { title: "Northern Virginia service area", description: "Review heating and cooling support for Manassas, Fairfax, Arlington, Alexandria, and nearby communities.", href: "/service-areas/northern-virginia" }
+    ],
+    relatedPostSlugs: ["furnace-carbon-monoxide-safety-checklist", "how-often-should-hvac-maintenance-be-scheduled", "heat-pump-blowing-cold-air-heat-mode"],
+    sources: [
+      { title: "Maintenance Checklist", publisher: "ENERGY STAR / U.S. Environmental Protection Agency", url: "https://www.energystar.gov/saveathome/heating-cooling/maintenance-checklist" },
+      { title: "HVAC Quality Installation", publisher: "ENERGY STAR / U.S. Environmental Protection Agency", url: "https://www.energystar.gov/saveathome/heating-cooling/hvac-quality-installation" },
+      { title: "Carbon Monoxide Fact Sheet", publisher: "U.S. Consumer Product Safety Commission", url: "https://www.cpsc.gov/safety-education/safety-guides/carbon-monoxide/carbon-monoxide-fact-sheet" },
+      { title: "Natural Gas Safety", publisher: "Washington Gas", url: "https://www.washingtongas.com/safety-education/safety/natural-gas-safety" },
+      { title: "What Is Furnace Short Cycling? Causes and Solutions", publisher: "Carrier", url: "https://www.carrier.com/us/en/residential/hvac-resources/furnaces/furnace-short-cycling/" },
+      { title: "Furnace Short Cycling: What It Is and How to Stop It", publisher: "Trane", url: "https://www.trane.com/residential/en/resources/troubleshooting/gas-furnaces/furnace-short-cycling/" }
+    ]
+  },
+  {
     slug: "heat-pump-blowing-cold-air-heat-mode",
     title: "Why Is My Heat Pump Blowing Cold Air in Heat Mode?",
     seoTitle: "Heat Pump Blowing Cold Air? Defrost vs. Repair | VA, DC & MD",
@@ -173,7 +317,7 @@ export const blogs: BlogPost[] = [
     seoTitle: "Furnace Safety Checklist for VA, DC & MD Homes",
     description: "Use this furnace and carbon monoxide safety checklist before heating season, including alarm checks, first-start warning signs, and when to leave.",
     date: "2026-09-23",
-    dateModified: "2026-10-09",
+    dateModified: "2026-12-05",
     readTime: "13 min read",
     category: "Furnace and carbon monoxide safety",
     focusKeyword: "furnace safety checklist",
@@ -305,6 +449,7 @@ export const blogs: BlogPost[] = [
     ],
     internalLinks: [
       { title: "Heating repair", description: "Request diagnosis for no heat, repeated cycling, unusual sounds or odors, and other non-emergency heating faults.", href: "/services/heating-repair" },
+      { title: "Furnace keeps turning on and off", description: "Use the short-cycling guide to record repeated brief heating calls and decide when the furnace needs diagnosis.", href: "/blog/furnace-keeps-turning-on-and-off" },
       { title: "HVAC maintenance", description: "Plan seasonal service for heating controls, airflow, operating condition, and system-specific safety checks.", href: "/services/hvac-maintenance" },
       { title: "Apartment and multifamily HVAC", description: "Coordinate access, unit-level service, recurring work, and property communication across multifamily buildings.", href: "/services/apartment-hvac" },
       { title: "Northern Virginia service area", description: "See heating and cooling support in Manassas, Fairfax, Arlington, Alexandria, and nearby communities.", href: "/service-areas/northern-virginia" },
@@ -315,7 +460,7 @@ export const blogs: BlogPost[] = [
       { title: "Heat pump blowing cold air", description: "Separate cooler-feeling heat-pump air and temporary defrost from persistent heat loss or ice that needs diagnosis.", href: "/blog/heat-pump-blowing-cold-air-heat-mode" },
       { title: "Hot & Cool project experience", description: "View examples of HVAC work for apartment communities and commercial properties across the region.", href: "/projects" }
     ],
-    relatedPostSlugs: ["heat-pump-blowing-cold-air-heat-mode", "heat-pump-vs-furnace-northern-virginia", "how-often-should-hvac-maintenance-be-scheduled"],
+    relatedPostSlugs: ["furnace-keeps-turning-on-and-off", "heat-pump-blowing-cold-air-heat-mode", "how-often-should-hvac-maintenance-be-scheduled"],
     sources: [
       { title: "Carbon Monoxide Poisoning Basics", publisher: "Centers for Disease Control and Prevention", url: "https://www.cdc.gov/carbon-monoxide/about/" },
       { title: "Carbon Monoxide Furnace Safety Fact Sheet", publisher: "Centers for Disease Control and Prevention", url: "https://www.cdc.gov/carbon-monoxide/media/pdfs/furnace.pdf" },
@@ -723,7 +868,7 @@ export const blogs: BlogPost[] = [
     seoTitle: "How Often to Schedule HVAC Maintenance in Virginia",
     description: "Learn when to schedule HVAC maintenance in Virginia, what affects service frequency, and what a seasonal heating or AC tune-up can help identify.",
     date: "2026-07-18",
-    dateModified: "2026-10-26",
+    dateModified: "2026-12-05",
     readTime: "8 min read",
     category: "HVAC maintenance",
     focusKeyword: "HVAC maintenance Northern Virginia",
@@ -743,6 +888,7 @@ export const blogs: BlogPost[] = [
     relatedServices: ["hvac-maintenance", "commercial-hvac", "apartment-hvac"],
     internalLinks: [
       { title: "HVAC maintenance service", description: "Discuss equipment condition, seasonal timing, and the appropriate scope for your property.", href: "/services/hvac-maintenance" },
+      { title: "Furnace keeps turning on and off", description: "Treat repeated brief furnace cycles as an active repair symptom, not as routine seasonal maintenance.", href: "/blog/furnace-keeps-turning-on-and-off" },
       { title: "Manassas heating and cooling service", description: "Arrange maintenance or describe an active repair problem in Manassas.", href: "/service-areas/manassas-va" }
     ],
   },
