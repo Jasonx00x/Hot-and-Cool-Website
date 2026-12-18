@@ -37,6 +37,141 @@ const articleImages = {
 
 export const blogs: BlogPost[] = [
   {
+    slug: "furnace-blowing-cold-air",
+    title: "Why Is My Furnace Blowing Cold Air?",
+    seoTitle: "Furnace Blowing Cold Air? VA, DC & MD Guide",
+    description: "Learn why a furnace may blow cool air, which checks are safe, when to shut it off, and when the problem needs heating repair.",
+    date: "2026-12-18",
+    dateModified: "2026-12-18",
+    readTime: "10 min read",
+    category: "Furnace troubleshooting",
+    focusKeyword: "furnace blowing cold air",
+    keywords: ["furnace blowing cold air", "furnace not blowing hot air", "heater blowing cold air", "furnace fan running no heat", "furnace repair Northern Virginia", "heating repair Manassas VA"],
+    image: "/images/blog/furnace-blowing-cold-air-guide.webp",
+    imageAlt: "Floor supply register with a lightweight ribbon showing airflow, beside a blank thermostat and a closed gas furnace in a utility area",
+    quickAnswer: "A furnace can move cool or room-temperature air when the thermostat fan is set to On, during a brief transition at the beginning or end of a heat call, or when the burners have stopped but the blower is still running. Restricted airflow, thermostat or control trouble, and ignition or fuel-related faults can produce the same symptom. Confirm Heat mode, set the fan to Auto, check a normal user-access filter, open supply registers and return grilles, and watch whether the room reaches the setpoint. Turn the furnace off and request repair if cool air continues or the home loses temperature. Leave immediately for a carbon monoxide alarm or natural-gas odor and call from outside.",
+    intro: "Warm air should follow when a furnace is heating, so a cold draft from the registers gets attention quickly. The blower can still run when the burners are off, which means airflow alone does not show that the furnace is producing heat. Homeowners and property teams in Northern Virginia, Washington, DC, and nearby Maryland can use the thermostat, temperature trend, and operating sequence to describe the problem without opening the cabinet or guessing at a failed part.",
+    sections: [
+      {
+        heading: "First confirm that the system is a furnace",
+        body: [
+          "A furnace and a heat pump can use the same ducts and thermostat, but they heat air differently. A gas or oil furnace burns fuel. An electric furnace uses resistance elements. A heat pump moves heat from outdoors and normally supplies air that may feel less hot against your hand than furnace air. Some homes use a dual-fuel system that includes both a heat pump and a furnace.",
+          "Check a recent service record, installation proposal, property equipment list, or an accessible model label before applying furnace advice. Do not identify the equipment from the thermostat or outdoor unit alone. If the property has a heat pump, use the separate guide to cool-feeling air, frost, and defrost operation. If you cannot tell, share the visible model information with the service company and leave the equipment closed."
+        ]
+      },
+      {
+        heading: "Watch whether the air warms and the room reaches the setpoint",
+        body: [
+          "A short burst of room-temperature air at the start or end of a heating call does not identify a failure. Air already inside the ducts may move before the supply air warms, and the blower may continue after the burners stop. The useful question is what happens next: does the air become warm, does the thermostat area gain temperature, and does the furnace finish the call normally?",
+          "Persistent cool air is different. Record the room temperature, requested temperature, thermostat mode, fan setting, and exact display message. Note when the blower starts, whether the air ever becomes warm, whether it cools again before the setpoint is reached, and whether the system makes another attempt. Check more than one register from normal occupied areas because one branch duct can feel different from the rest of the system.",
+          "Do not use your hand at one register as the only test. A room thermometer or the thermostat trend gives better context. If the indoor temperature keeps falling while the thermostat calls for heat, treat the problem as an active loss of heat."
+        ]
+      },
+      {
+        heading: "Make these safe checks before calling",
+        body: [
+          "Confirm that the thermostat is set to Heat and the setpoint is above the measured room temperature. Set the fan to Auto unless the equipment manual calls for another setting. In the On position, the blower may circulate room-temperature air between heating calls. Review ordinary schedule, hold, and battery indicators, but stay out of installer menus and do not remove thermostat wiring.",
+          "Check the filter only if it is in a routine user-access location. Follow the equipment instructions for size, airflow direction, and filter type. ENERGY STAR recommends inspecting, cleaning, or changing filters monthly and notes that a dirty filter can increase operating costs and damage equipment. The right replacement interval still depends on the filter, system use, and manufacturer guidance.",
+          "Open supply registers and uncover return grilles. Move furniture, rugs, curtains, and stored items that block normal airflow. Leave furnace panels, fuel valves, vent connectors, switches, burners, sensors, and electrical parts alone. One check of normal controls and accessible airflow is enough; repeated resets can hide useful fault information or restart equipment that shut down for a reason."
+        ],
+        bullets: [
+          "Confirm Heat mode, the setpoint, and the thermostat fan setting",
+          "Check a normal user-access filter using the equipment instructions",
+          "Open and uncover supply registers and return grilles",
+          "Record whether the air warms and whether the room temperature rises",
+          "Leave panels closed and avoid repeated resets"
+        ]
+      },
+      {
+        heading: "Why the blower can run without warm air",
+        body: "The same symptom can come from different parts of the heating sequence. A technician needs to observe the equipment and take system-specific measurements before naming the cause.",
+        subsections: [
+          {
+            heading: "The fan is circulating air between heat calls",
+            body: "When the thermostat fan is set to On, the blower can run whether or not the furnace is actively heating. That air may feel cool because it is near room temperature and moving across your skin. Switching the fan to Auto is a normal user setting for many systems, but follow the thermostat and equipment manual when their instructions differ."
+          },
+          {
+            heading: "Restricted airflow triggered a safety response",
+            body: "A clogged or unsuitable filter, blocked return, closed registers, blower problem, or another restriction can allow excess heat to build inside the furnace. A high-limit safety control may stop burner operation while the blower continues to cool the equipment. Carrier identifies this as one reason a furnace can move cool air after the heat stops. Replace only the correct accessible filter and open grilles. Persistent operation needs professional diagnosis."
+          },
+          {
+            heading: "The ignition or flame-proving sequence did not continue",
+            body: "A fuel-burning furnace must ignite and confirm safe burner operation before continuing the heat call. Ignition, flame-proving, pressure-switch, venting, fuel-delivery, or control faults can stop the burners while other parts of the system still operate. These conditions can look alike from the living space. Do not relight an unfamiliar pilot, clean a flame sensor, adjust a gas valve, bypass a switch, or open the cabinet to watch the flame."
+          },
+          {
+            heading: "The thermostat, blower, or control system needs diagnosis",
+            body: "A thermostat input, damaged wiring, blower-control fault, sensor, circuit board, or equipment configuration can change when the fan and heat operate. Record a blank screen, fault message, recent thermostat change, outage, or service visit. Leave wiring and setup changes to a qualified technician."
+          }
+        ]
+      },
+      {
+        heading: "Know when to turn the furnace off or leave",
+        body: [
+          "Turn the furnace off using the normal thermostat control and request prompt heating repair when cool air continues after the basic checks, the room temperature keeps falling, the burners appear to stop while the blower continues, or a new bang, scraping sound, burning odor, breaker trip, or fault message appears. Do not keep raising the setpoint or cycling power to force another attempt.",
+          "A carbon monoxide alarm requires a different response. CPSC advises moving everyone outside immediately, calling 911 or the fire department, accounting for everyone, and staying out until responders say it is safe to return. Do not search for the source. Carbon monoxide has no smell, so the absence of an odor does not overrule an alarm.",
+          "If you smell natural gas or hear hissing near gas equipment, leave without operating switches or devices. Call 911 and Washington Gas or the serving gas utility from a safe location. Smoke, visible flame outside the burner compartment, scorching, or an active electrical event also calls for emergency response."
+        ]
+      },
+      {
+        heading: "Give the service team a clear symptom record",
+        body: [
+          "Useful notes include the equipment type and fuel if known, thermostat display, room temperature and setpoint, fan setting, rooms affected, filter condition, and the first time the problem appeared. Record whether the air starts warm and turns cool, stays cool for the whole call, or changes after a brief burner sound. A short video from a normal occupied area may capture the thermostat and sound without opening the equipment.",
+          "For an apartment or managed property, include the building and unit, equipment location, resident contact, access instructions, approval contact, and whether other units have the same complaint. Tell the service team about a recent thermostat or filter change, outage, renovation, maintenance visit, alarm, or gas-utility response without assuming it caused the problem.",
+          "Those details help the technician reproduce the complaint. Diagnosis may still require checks of the thermostat call, ignition sequence, safety controls, airflow, temperature rise, venting, electrical operation, and fuel-related components at the equipment."
+        ]
+      },
+      {
+        heading: "Schedule repair for persistent cold air",
+        body: [
+          "A furnace that keeps moving cool air while the home loses temperature has an active repair symptom. Routine maintenance is for planned inspection when the system is operating normally. Tell the scheduler that the blower runs but the air does not become warm so the visit can be prepared as diagnosis.",
+          "The finding may involve airflow, thermostat input, ignition, a sensor, safety control, motor, venting, or another equipment-specific condition. Cool air by itself does not prove that the furnace needs replacement. A replacement discussion should use the actual fault, furnace condition, repair history, installation, and fit for the building.",
+          "Hot & Cool Services provides furnace and heat-pump repair in Manassas and across Northern Virginia, Washington, DC, and nearby Maryland. Share the symptom record, equipment type, property address, and access details when requesting service. For a CO alarm, gas odor, smoke, fire, or possible exposure symptoms, leave and call emergency services first."
+        ]
+      }
+    ],
+    relatedServices: ["heating-repair", "hvac-maintenance", "apartment-hvac"],
+    faqTitle: "Furnace cold-air questions",
+    faqIntro: "These answers help separate normal blower operation from a furnace that is no longer producing heat.",
+    faqs: [
+      {
+        question: "Why is my furnace blowing cold air when the heat is on?",
+        answer: "The thermostat fan may be set to On, the blower may be running at the beginning or end of a heating call, or the burners may have stopped because of an airflow, ignition, safety-control, thermostat, or other equipment fault. Confirm Heat mode, set the fan to Auto, check an accessible filter and open grilles, then request repair if the air stays cool or the room temperature falls."
+      },
+      {
+        question: "Can a dirty furnace filter cause cool air from the vents?",
+        answer: "A dirty or unsuitable filter can restrict airflow. Excess heat may trigger a safety limit that stops the burners while the blower keeps running to cool the furnace. Check only a routine user-access filter and install the specified size and type. Persistent cool air needs diagnosis."
+      },
+      {
+        question: "Why does my furnace fan run when there is no heat?",
+        answer: "A fan set to On circulates air between heating calls. The blower may also continue after burner operation ends or while a safety control responds to excess temperature. Set the fan to Auto if that matches the equipment instructions, record the pattern, and request service when the home is not warming."
+      },
+      {
+        question: "Should I reset a furnace that is blowing cold air?",
+        answer: "Avoid repeated resets. Confirm ordinary thermostat settings, the accessible filter, and open grilles once. If the air remains cool or the furnace shuts itself down, turn it off with the thermostat and request repair. Leave panels, breakers, wiring, fuel valves, and safety controls alone."
+      },
+      {
+        question: "When is cold air from a furnace an emergency?",
+        answer: "Leave immediately for a carbon monoxide alarm or natural-gas odor and call emergency services or the gas utility from outside. Smoke, fire, visible flame outside the burner compartment, scorching, or an active electrical event also needs emergency response. Persistent cold air without those warnings still calls for prompt heating diagnosis."
+      }
+    ],
+    internalLinks: [
+      { title: "Heating repair", description: "Request diagnosis when the blower runs but a furnace does not produce steady heat or the home keeps losing temperature.", href: "/services/heating-repair" },
+      { title: "Furnace keeps turning on and off", description: "Use the short-cycling guide when repeated brief starts and stops are the main symptom.", href: "/blog/furnace-keeps-turning-on-and-off" },
+      { title: "Heat pump blowing cold air", description: "Use the heat-pump guide when the property has an outdoor heat pump and the symptom may involve defrost or cooler supply air.", href: "/blog/heat-pump-blowing-cold-air-heat-mode" },
+      { title: "Furnace and carbon monoxide safety", description: "Follow the separate emergency and seasonal guidance for alarms, gas odor, first-start concerns, and fuel-burning equipment.", href: "/blog/furnace-carbon-monoxide-safety-checklist" },
+      { title: "HVAC maintenance", description: "Plan seasonal service when the system is operating normally and no active loss of heat is present.", href: "/services/hvac-maintenance" },
+      { title: "Northern Virginia service area", description: "Review heating and cooling support in Manassas, Fairfax, Arlington, Alexandria, and nearby communities.", href: "/service-areas/northern-virginia" }
+    ],
+    relatedPostSlugs: ["furnace-keeps-turning-on-and-off", "furnace-carbon-monoxide-safety-checklist", "heat-pump-blowing-cold-air-heat-mode"],
+    sources: [
+      { title: "Maintenance Checklist", publisher: "ENERGY STAR / U.S. Environmental Protection Agency", url: "https://www.energystar.gov/saveathome/heating-cooling/maintenance-checklist" },
+      { title: "Carbon Monoxide Fact Sheet", publisher: "U.S. Consumer Product Safety Commission", url: "https://www.cpsc.gov/safety-education/safety-guides/carbon-monoxide/carbon-monoxide-fact-sheet" },
+      { title: "Natural Gas Safety", publisher: "Washington Gas", url: "https://www.washingtongas.com/safety-education/safety/natural-gas-safety" },
+      { title: "Reasons Your Furnace Is Blowing Cold Air and How to Fix Them", publisher: "Carrier", url: "https://www.carrier.com/us/en/residential/hvac-resources/furnaces/furnace-blowing-cold-air/" },
+      { title: "Signs You Need Furnace Repair", publisher: "Trane", url: "https://www.trane.com/residential/en/resources/blog/signs-you-need-furnace-repair/" }
+    ]
+  },
+  {
     slug: "furnace-keeps-turning-on-and-off",
     title: "Why Does My Furnace Keep Turning On and Off?",
     seoTitle: "Furnace Keeps Turning On and Off? VA, DC & MD Guide",
@@ -164,13 +299,14 @@ export const blogs: BlogPost[] = [
     ],
     internalLinks: [
       { title: "Heating repair", description: "Request property-specific diagnosis when a furnace repeatedly starts and stops or cannot maintain temperature.", href: "/services/heating-repair" },
+      { title: "Furnace blowing cold air", description: "Use the cold-air guide when the blower runs but the supply air does not warm or the room temperature keeps falling.", href: "/blog/furnace-blowing-cold-air" },
       { title: "Furnace and carbon monoxide safety", description: "Follow the separate emergency and seasonal guidance for gas odor, carbon monoxide alarms, first-start concerns, and fuel-burning equipment.", href: "/blog/furnace-carbon-monoxide-safety-checklist" },
       { title: "HVAC maintenance", description: "Plan seasonal care when the system is operating normally and no active repair symptom is present.", href: "/services/hvac-maintenance" },
       { title: "How often to schedule HVAC maintenance", description: "Compare planned maintenance with the different response needed for repeated shutdowns or another active fault.", href: "/blog/how-often-should-hvac-maintenance-be-scheduled" },
       { title: "Heat pump blowing cold air", description: "Use the heat-pump guide when the property has an outdoor heat pump and the symptom involves cool air, frost, or defrost behavior.", href: "/blog/heat-pump-blowing-cold-air-heat-mode" },
       { title: "Northern Virginia service area", description: "Review heating and cooling support for Manassas, Fairfax, Arlington, Alexandria, and nearby communities.", href: "/service-areas/northern-virginia" }
     ],
-    relatedPostSlugs: ["furnace-carbon-monoxide-safety-checklist", "how-often-should-hvac-maintenance-be-scheduled", "heat-pump-blowing-cold-air-heat-mode"],
+    relatedPostSlugs: ["furnace-blowing-cold-air", "furnace-carbon-monoxide-safety-checklist", "heat-pump-blowing-cold-air-heat-mode"],
     sources: [
       { title: "Maintenance Checklist", publisher: "ENERGY STAR / U.S. Environmental Protection Agency", url: "https://www.energystar.gov/saveathome/heating-cooling/maintenance-checklist" },
       { title: "HVAC Quality Installation", publisher: "ENERGY STAR / U.S. Environmental Protection Agency", url: "https://www.energystar.gov/saveathome/heating-cooling/hvac-quality-installation" },
@@ -296,13 +432,14 @@ export const blogs: BlogPost[] = [
     ],
     internalLinks: [
       { title: "Heating repair", description: "Request property-specific diagnosis when the heat pump cannot maintain temperature, stays iced over, or shows another fault sign.", href: "/services/heating-repair" },
+      { title: "Furnace blowing cold air", description: "Use the furnace guide when the property has a furnace and the blower runs without steady warm air.", href: "/blog/furnace-blowing-cold-air" },
       { title: "HVAC maintenance", description: "Plan seasonal condition checks when the system is operating normally and no active repair symptom is present.", href: "/services/hvac-maintenance" },
       { title: "Heat pump vs. furnace", description: "Compare how heat pumps and furnaces create and deliver heat before making a replacement decision.", href: "/blog/heat-pump-vs-furnace-northern-virginia" },
       { title: "Furnace and carbon monoxide safety", description: "Use the separate emergency guidance for fuel-burning backup heat, gas odor, carbon monoxide alarms, or possible exposure symptoms.", href: "/blog/furnace-carbon-monoxide-safety-checklist" },
       { title: "One room hotter than the rest", description: "Follow the room-by-room airflow guide for a comfort problem isolated to one room or part of the property.", href: "/blog/one-room-hotter-than-rest-of-house" },
       { title: "Northern Virginia service area", description: "Review heating and cooling support for Manassas, Fairfax, Arlington, Alexandria, and nearby communities.", href: "/service-areas/northern-virginia" }
     ],
-    relatedPostSlugs: ["heat-pump-vs-furnace-northern-virginia", "furnace-carbon-monoxide-safety-checklist", "one-room-hotter-than-rest-of-house"],
+    relatedPostSlugs: ["furnace-blowing-cold-air", "heat-pump-vs-furnace-northern-virginia", "furnace-carbon-monoxide-safety-checklist"],
     sources: [
       { title: "Heat Pumps", publisher: "U.S. Department of Energy", url: "https://www.energy.gov/heat-pumps" },
       { title: "Air-Source Heat Pumps", publisher: "ENERGY STAR / U.S. Environmental Protection Agency", url: "https://www.energystar.gov/products/air_source_heat_pumps" },
@@ -449,6 +586,7 @@ export const blogs: BlogPost[] = [
     ],
     internalLinks: [
       { title: "Heating repair", description: "Request diagnosis for no heat, repeated cycling, unusual sounds or odors, and other non-emergency heating faults.", href: "/services/heating-repair" },
+      { title: "Furnace blowing cold air", description: "Use the cold-air guide when the blower runs but the furnace does not produce steady heat.", href: "/blog/furnace-blowing-cold-air" },
       { title: "Furnace keeps turning on and off", description: "Use the short-cycling guide to record repeated brief heating calls and decide when the furnace needs diagnosis.", href: "/blog/furnace-keeps-turning-on-and-off" },
       { title: "HVAC maintenance", description: "Plan seasonal service for heating controls, airflow, operating condition, and system-specific safety checks.", href: "/services/hvac-maintenance" },
       { title: "Apartment and multifamily HVAC", description: "Coordinate access, unit-level service, recurring work, and property communication across multifamily buildings.", href: "/services/apartment-hvac" },
@@ -460,7 +598,7 @@ export const blogs: BlogPost[] = [
       { title: "Heat pump blowing cold air", description: "Separate cooler-feeling heat-pump air and temporary defrost from persistent heat loss or ice that needs diagnosis.", href: "/blog/heat-pump-blowing-cold-air-heat-mode" },
       { title: "Hot & Cool project experience", description: "View examples of HVAC work for apartment communities and commercial properties across the region.", href: "/projects" }
     ],
-    relatedPostSlugs: ["furnace-keeps-turning-on-and-off", "heat-pump-blowing-cold-air-heat-mode", "how-often-should-hvac-maintenance-be-scheduled"],
+    relatedPostSlugs: ["furnace-blowing-cold-air", "furnace-keeps-turning-on-and-off", "heat-pump-blowing-cold-air-heat-mode"],
     sources: [
       { title: "Carbon Monoxide Poisoning Basics", publisher: "Centers for Disease Control and Prevention", url: "https://www.cdc.gov/carbon-monoxide/about/" },
       { title: "Carbon Monoxide Furnace Safety Fact Sheet", publisher: "Centers for Disease Control and Prevention", url: "https://www.cdc.gov/carbon-monoxide/media/pdfs/furnace.pdf" },
