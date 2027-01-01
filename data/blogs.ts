@@ -320,94 +320,72 @@ export const blogs: BlogPost[] = [
     slug: "heat-pump-blowing-cold-air-heat-mode",
     title: "Why Is My Heat Pump Blowing Cold Air in Heat Mode?",
     seoTitle: "Heat Pump Blowing Cold Air? Defrost vs. Repair | VA, DC & MD",
-    description: "See why a heat pump may blow cool air in heat mode, how defrost works, which checks are safe, and when the system needs professional diagnosis.",
+    description: "Cool air at the vent and steam outside? Learn what to look for on your thermostat during defrost and when to call for heat pump repair.",
     date: "2026-10-23",
-    dateModified: "2026-10-23",
-    readTime: "9 min read",
+    dateModified: "2027-01-01",
+    readTime: "6 min read",
     category: "Heat pump troubleshooting",
     focusKeyword: "heat pump blowing cold air",
     keywords: ["heat pump blowing cold air", "heat pump not heating", "heat pump defrost mode", "heat pump outdoor unit frozen", "auxiliary heat vs emergency heat", "heat pump repair Northern Virginia"],
     image: "/images/blog/heat-pump-defrost-cold-air-guide.webp",
     imageAlt: "Residential air-source heat pump releasing a small plume of water vapor during a light-frost defrost cycle",
-    quickAnswer: "Cool-feeling air can happen during normal heat-pump operation. The supply air may feel less hot than furnace air, the indoor fan may circulate room-temperature air between heating calls, and a short defrost cycle can temporarily change what you feel at the register. Watch whether the home holds the thermostat setpoint and whether the system returns to steady heating. Confirm Heat mode, set the fan to Auto, check an accessible filter and open grilles, and note any thermostat message or outdoor-unit frost. Call for diagnosis when cool air persists, the indoor temperature keeps falling, heavy ice does not clear, a breaker trips, or a new electrical or mechanical symptom appears.",
-    intro: "Heat-pump air often feels less hot than furnace air, even while it warms the home. The system may also pause ordinary heating while the outdoor coil defrosts. The thermostat trend, the length of the change, and any warning signs help separate normal operation from a loss of heat. Homeowners and property teams in Northern Virginia, Washington, DC, and nearby Maryland can use this guide to document the symptom safely and decide when to request heating repair.",
+    quickAnswer: "Check the room temperature. If your heat pump blows cool air for a few minutes, then resumes heating and holds the temperature you set, you may have caught it defrosting. Call for heating repair if the house keeps getting colder, the air stays cold while the thermostat calls for heat or heavy ice stays on the outdoor unit.",
+    intro: "On a damp winter morning in Northern Virginia, you might feel a cool draft indoors just as a puff of steam rises from the outdoor unit. Look at the thermostat before you change anything. Write down both numbers, the room temperature and the temperature you set. Check them again when heating resumes.",
     sections: [
       {
-        heading: "First confirm that the equipment is a heat pump",
+        heading: "What the two temperatures tell you",
         body: [
-          "An outdoor unit can look like an air conditioner, so check a recent service record, installation proposal, property equipment list, or manufacturer label that is visible without removing a panel. Many heat-pump thermostats display AUX or Emergency Heat, but labels and backup-heat arrangements vary. The thermostat display alone cannot confirm the equipment type.",
-          "A heat pump moves heat through a refrigeration cycle. A furnace produces heat and has different operating and safety concerns. Some properties use a dual-fuel system that pairs both types. If you cannot identify the equipment, record the indoor and outdoor model numbers from accessible labels and ask the service company or property manager. Leave the cabinet closed."
+          "Say you set the heat to 70°F. The room reads 69°F when you feel the draft. Later it reaches 70°F and stays there. Even if the air at the vent feels lukewarm compared with furnace air, the heat pump warmed the room.",
+          "Now suppose you leave the setting at 70°F and the room drops from 69°F to 67°F while the system keeps trying to heat. Call for repair as soon as you see that downward trend. You don't have to wait for a two-degree drop.",
+          "If only one bedroom stays cold while the hallway thermostat reads 70°F, mention that room when you call. Check whether a rug or dresser covers the vent."
         ]
       },
       {
-        heading: "Cooler-feeling air can still be normal heat-pump operation",
+        heading: "Why you see steam outside and feel cool air inside",
         body: [
-          "A heat pump transfers outdoor heat into the home. It does not use the very hot combustion surface found in a furnace, so the supply air can feel less hot against your skin while it is still warming the room. Air movement also feels cool when it is below body temperature. Your hand at the register is a poor test of heating performance.",
-          "Watch the room temperature and the pattern over time. If the thermostat is in Heat mode, the property holds the setpoint, and the system cycles or modulates normally, less-hot supply air may not indicate a fault. If the fan is set to On, it can also circulate room-temperature air between active heating calls. Setting the fan to Auto lets the controls decide when the blower should run for most systems. Follow the equipment and thermostat manuals when their instructions differ."
+          "Frost can collect on the outdoor coil in cold, damp weather. To melt it, the heat pump briefly reverses direction and sends heat outside. The outdoor fan may stop and you may see steam as the frost clears. Backup heat can keep the air indoors warm enough that you barely notice the change.",
+          "Trane describes a reversal lasting a few minutes. Timing varies by model and weather. Look for the frost to clear and heating to resume. If ice coats the unit and stays there, request service. Leave the ice alone. Never chip it off or pour hot water on the coil."
         ]
       },
       {
-        heading: "A brief defrost cycle can change the air at the registers",
+        heading: "What you can check safely",
         body: [
-          "In cold, damp weather, moisture can freeze on an air-source heat pump's outdoor coil. The system periodically enters defrost mode to warm the coil and clear the frost. During that temporary change, the outdoor fan may stop, the sound may change, water vapor or water may appear outside, and some occupants may notice cooler indoor air. Systems with configured backup heat may use it during defrost. Other arrangements behave differently.",
-          "A light frost that clears as the system completes its normal cycle is different from the outdoor unit becoming encased in heavy or persistent ice. Do not chip ice, pour hot water on the coil, block drainage, or force the controls into a test mode. Watch from a safe location and note whether the unit returns to heating and whether the indoor temperature recovers. Because defrost timing depends on the equipment, controls, and conditions, there is no universal duration that proves a cycle is normal."
-        ]
-      },
-      {
-        heading: "Make these safe observations before calling",
-        body: [
-          "Start with controls and airflow that are meant for normal user access. Confirm that the thermostat is set to Heat, not Cool or fan-only operation, and set the fan to Auto unless the equipment manual says otherwise. Note the current room temperature, setpoint, exact thermostat message, and whether AUX or another indicator appears. Avoid installer menus, wiring changes, or repeated resets.",
-          "Check the filter only if it is in a routine access location and use the size and type specified for the system. Keep supply registers and return grilles open and unobstructed. From the ground or another safe location, look for light frost, heavy ice, blocked airflow, or water from a gutter or roof reaching the outdoor unit. Do not remove panels, reach through a grille, climb onto a roof, or work around live electrical components."
+          "A heat pump and a central air conditioner can look alike. If you're unsure which you have, check your service record or ask your property manager. Some homes have both a heat pump and a backup furnace."
         ],
         bullets: [
-          "Confirm Heat mode and set the thermostat fan to Auto",
-          "Record the indoor temperature, setpoint, messages, and when the symptom began",
-          "Check the normal user-access filter without opening equipment panels",
-          "Open and uncover supply registers and return grilles",
-          "Observe outdoor frost or ice from a safe location and take a photo if practical",
-          "Stop repeated breaker resets and report any new odor, sound, or electrical symptom"
+          "Confirm Heat mode. A fan set to On can circulate room air between heating cycles. Choose Auto unless your manual says otherwise.",
+          "Check the filter if you can reach it without opening an equipment panel. Follow the manual for replacement.",
+          "Keep supply vents and return grilles clear.",
+          "From a safe spot on the ground, look for ice or snow blocking the outdoor unit. Keep your hands out of the grille and leave the panels closed.",
+          "Photograph any thermostat message. Leave installer settings and wiring alone."
         ]
       },
       {
-        heading: "Know when cool air points to a repair problem",
+        heading: "Should I switch to Emergency Heat if I see AUX?",
         body: [
-          "Request professional diagnosis when the property keeps losing temperature, cool air continues through active heating calls, the system cannot reach or maintain the setpoint, or heavy ice remains on the outdoor unit. Weak airflow, repeated starts and stops, an outdoor fan or compressor that behaves abnormally, frequent fault messages, and auxiliary heat behavior that is new or unexplained are also useful reasons to call.",
-          "A technician may need to separate thermostat or control problems from restricted airflow, defrost-control or sensor faults, reversing-valve operation, refrigerant-side performance, outdoor-unit drainage or airflow, and the configured backup-heat system. Several faults can feel the same at a register, and a visible symptom cannot identify the failed component by itself.",
-          "Treat smoke, scorching, a strong electrical or burning odor, or a repeatedly tripping breaker as a reason to stop operating the system and get prompt professional or emergency guidance. If the property has fuel-burning backup heat and you smell natural gas, a carbon monoxide alarm sounds, or anyone has possible exposure symptoms, stop troubleshooting, leave, and follow emergency procedures."
+          "Leave the thermostat in Heat. AUX usually means the controls have called for backup heat automatically. You might see it during defrost, after turning up the thermostat or on a day when the heat pump needs help keeping up. If AUX stays on much longer than usual in similar weather, mention it to your technician.",
+          "On many thermostats, selecting Emergency Heat takes the heat pump out of service and runs the backup alone. That could be electric heat strips or a furnace. Follow your equipment manual or a technician's advice about when to use this setting. Don't switch to Emergency Heat just to test the system."
         ]
       },
       {
-        heading: "How auxiliary heat and emergency heat work differently",
+        heading: "When to stop checking",
         body: [
-          "Auxiliary heat is a supplemental source that the thermostat or system controls can call automatically. Depending on the installation, it may be electric resistance heat or a fuel-burning furnace in a dual-fuel system. It may operate during defrost, while recovering from a large setpoint change, or when the heat pump cannot meet the building's heating demand on its own. A brief AUX indication can be normal.",
-          "Emergency Heat is typically a manual thermostat mode that disables normal heat-pump operation and relies on the configured backup source. Do not use it as a general test or a shortcut for faster heating. Labels and control logic vary, so follow the thermostat and equipment manuals or professional direction. If the primary heat pump appears to have failed, call for service and ask how to operate the property while waiting."
+          "If you see smoke or fire, smell gas, hear a carbon monoxide alarm or suspect carbon monoxide exposure, get everyone outside immediately. Call 911 from outside and wait for responders to say it's safe to return. Leave switches and the thermostat alone.",
+          "If a breaker trips or you notice scorching or a burning smell, stop using the system. Leave the breaker alone and get professional help. If you suspect a fire, leave immediately and call 911 from outside.",
+          "Call for repair if heating fails to resume, airflow becomes weak, the unit keeps starting and stopping or the thermostat shows a recurring fault. A technician can check airflow, the defrost controls and the backup heat to find out why the house isn't warming up."
         ]
       },
       {
-        heading: "What a technician may evaluate",
+        heading: "What to tell the repair team",
         body: [
-          "A useful diagnosis starts with the symptom history and the system's actual operation. The technician may review thermostat calls and configuration, indoor and outdoor electrical operation, airflow and filter condition, temperature response, fault history, defrost controls and sensors, reversing-valve operation, refrigerant-side measurements, outdoor-coil condition, and the setup of electric or dual-fuel backup heat.",
-          "The findings determine the next step. It may involve the controls, airflow, defrost system, electrical components, refrigerant circuit, backup heat, or another property-specific condition. Routine maintenance covers seasonal condition checks. Schedule an active loss of heat, persistent ice, or electrical symptom as a repair concern so the service team can prepare for the complaint."
-        ]
-      },
-      {
-        heading: "Apartments and managed properties need clear symptom records",
-        body: [
-          "For an apartment, condominium, or managed property, record the building and unit number, thermostat mode and message, current and requested temperatures, rooms affected, when the problem started, visible outdoor-unit condition, and whether neighboring units report the same issue. Include access instructions, equipment location, pets, parking or roof-access rules, and the person who can authorize work.",
-          "Residents should follow the property's reporting process, but management notification should never delay evacuation or emergency response for smoke, fire, gas odor, a carbon monoxide alarm, or possible exposure symptoms. Property teams should distinguish a single-unit control or airflow complaint from a shared equipment or building-wide heating problem before assigning the work order."
-        ]
-      },
-      {
-        heading: "Choose the next step for heat-pump trouble in VA, DC, and Maryland",
-        body: [
-          "If the home holds temperature and the system returns to normal after a brief operating change, continue monitoring and record the pattern for the next maintenance visit. If indoor temperature keeps falling, cool air persists, heavy ice does not clear, or another fault sign appears, schedule heating repair. The feeling at one register cannot identify the failed part.",
-          "Hot & Cool Services provides heating repair for homes, apartments, businesses, and managed properties across Manassas and Northern Virginia, Washington, DC, and nearby Maryland communities. Share the equipment type if known, thermostat display, temperature trend, outdoor-unit observations, and property access details when requesting service."
+          "Try a short report like this. 'It's set to 70 and it's down to 67. The display says Heat and AUX. The vents in every room have been blowing cool air since breakfast.' Include any error code and whether the frost cleared.",
+          "In an apartment, report the problem to maintenance with your unit number and access instructions. Tell them if other apartments have lost heat too. In an emergency, get out and call 911 before contacting management.",
+          "Hot & Cool Services handles heating repair in Northern Virginia, Washington, DC, and nearby Maryland. If your home is losing heat, request a repair visit. If the draft passed and the house stays warm, save your notes for your next maintenance visit."
         ]
       }
     ],
     relatedServices: ["heating-repair", "hvac-maintenance", "apartment-hvac"],
     faqTitle: "Heat pump cold-air and defrost questions",
-    faqIntro: "These answers distinguish common operating patterns from symptoms that need property-specific diagnosis.",
     faqs: [
       {
         question: "Why does heat-pump air feel cooler than furnace air?",
@@ -415,7 +393,7 @@ export const blogs: BlogPost[] = [
       },
       {
         question: "Does a heat pump blow cool air during defrost mode?",
-        answer: "Some occupants may notice cooler air while the outdoor coil defrosts, especially when the system does not use backup heat during that interval. The system should return to normal heating. Persistent cool air or a falling indoor temperature needs professional diagnosis."
+        answer: "You may feel cooler air while the outdoor coil defrosts, especially when the system does not use backup heat during that interval. The system should return to normal heating. Persistent cool air or a falling indoor temperature needs professional diagnosis."
       },
       {
         question: "Is frost on the outdoor heat-pump unit normal?",
@@ -427,13 +405,13 @@ export const blogs: BlogPost[] = [
       },
       {
         question: "When should I call for heat-pump repair?",
-        answer: "Call when the home keeps losing temperature, cool air persists during active heating, heavy ice does not clear, the system cannot return from an abnormal operating pattern, a breaker trips, or a new mechanical, electrical, or control symptom appears."
+        answer: "Call when your home keeps getting colder, cool air persists during active heating, heavy ice does not clear, heating fails to resume, a breaker trips, or a new mechanical, electrical, or control symptom appears."
       }
     ],
     internalLinks: [
-      { title: "Heating repair", description: "Request property-specific diagnosis when the heat pump cannot maintain temperature, stays iced over, or shows another fault sign.", href: "/services/heating-repair" },
-      { title: "Furnace blowing cold air", description: "Use the furnace guide when the property has a furnace and the blower runs without steady warm air.", href: "/blog/furnace-blowing-cold-air" },
-      { title: "HVAC maintenance", description: "Plan seasonal condition checks when the system is operating normally and no active repair symptom is present.", href: "/services/hvac-maintenance" },
+      { title: "Heating repair", description: "Schedule a repair when the heat pump cannot maintain temperature, stays iced over, or shows another fault sign.", href: "/services/heating-repair" },
+      { title: "Furnace blowing cold air", description: "Use the furnace guide when you have a furnace and the blower runs without steady warm air.", href: "/blog/furnace-blowing-cold-air" },
+      { title: "HVAC maintenance", description: "Schedule a seasonal check once your system is heating normally.", href: "/services/hvac-maintenance" },
       { title: "Heat pump vs. furnace", description: "Compare how heat pumps and furnaces create and deliver heat before making a replacement decision.", href: "/blog/heat-pump-vs-furnace-northern-virginia" },
       { title: "Furnace and carbon monoxide safety", description: "Use the separate emergency guidance for fuel-burning backup heat, gas odor, carbon monoxide alarms, or possible exposure symptoms.", href: "/blog/furnace-carbon-monoxide-safety-checklist" },
       { title: "One room hotter than the rest", description: "Follow the room-by-room airflow guide for a comfort problem isolated to one room or part of the property.", href: "/blog/one-room-hotter-than-rest-of-house" },
@@ -441,6 +419,7 @@ export const blogs: BlogPost[] = [
     ],
     relatedPostSlugs: ["furnace-blowing-cold-air", "heat-pump-vs-furnace-northern-virginia", "furnace-carbon-monoxide-safety-checklist"],
     sources: [
+      { title: "Carbon Monoxide Fact Sheet", publisher: "U.S. Consumer Product Safety Commission", url: "https://www.cpsc.gov/safety-education/safety-guides/carbon-monoxide/carbon-monoxide-fact-sheet" },
       { title: "Heat Pumps", publisher: "U.S. Department of Energy", url: "https://www.energy.gov/heat-pumps" },
       { title: "Air-Source Heat Pumps", publisher: "ENERGY STAR / U.S. Environmental Protection Agency", url: "https://www.energystar.gov/products/air_source_heat_pumps" },
       { title: "Heat Pump Troubleshooting Guide", publisher: "Carrier", url: "https://www.carrier.com/us/en/residential/hvac-resources/heat-pumps/heat-pump-troubleshooting/" },
